@@ -35,4 +35,6 @@ Web-интерфейс:
 ![image](https://github.com/user-attachments/assets/72f9514b-e282-41d6-b407-fcf7ace4c8ae)     
 Сохраняем сети и файлы с окончанием 1.  
 
+Кластеры из Pajek 
+Описание DeepSeek 
 
