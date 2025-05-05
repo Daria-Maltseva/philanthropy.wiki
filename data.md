@@ -3,7 +3,7 @@
 Поисковый запрос:     
 `title & abstract: "philanthropy" OR "philanthropic"`    
 = 35 910 публикаций     
-Уточнение: 
+Уточнение:     
 `is not paratext, is not dataset `     
 `citations: 1 - 7000 (процитировано 1 раз и более) ` 
 Итого 15 710 публикаций     
