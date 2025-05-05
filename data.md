@@ -1,5 +1,5 @@
 # Сбор данных 
-## 1. Широкий запрос - philanthropy    
+## 1. Широкий запрос - philanthropy + philanthropic    
 Поисковый запрос:     
 `title & abstract: "philanthropy" OR "philanthropic"`    
 = 35 910 публикаций     
