@@ -1,4 +1,4 @@
-Welcome to the philanthropy wiki!
+Welcome to the philanthropy wiki!     
 Здесь мы собираем информацию по проекту "Филантропия": 
 
 Основные шаги:      
