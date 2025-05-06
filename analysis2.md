@@ -1,0 +1,17 @@
+# Private wealth 
+## Сеть ключевых слов     
+Всего 730 ключевых слов которые встречаются минимум 1 раз.       
+LCC = 514 слов      
+Порог 2, 189 слов без изолянтов (209 с)       
+![Private_wealth_co-occurrence_2threshold](https://github.com/user-attachments/assets/0f57199e-5fc3-4649-8f2d-0fc9028e5ed8)
+файлы с окончанием 4      
+
+## Семантическая сеть 
+Порог 2, 380 слов из 2000+ слов, 369 в основном компоненте. 
+![Private_wealth_semantic_2threshold](https://github.com/user-attachments/assets/caab30b1-3e90-4f65-88e6-56182593de45)
+файлы с окончанием 5     
+ 
+# Social impact 
+## Сеть ключевых слов    
+
+## Семантическая сеть 
