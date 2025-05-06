@@ -20,9 +20,9 @@ LCC = 514 слов
 файлы с окончанием 6.    
  
 ## Семантическая сеть 
-8683 токенов, порог  5 - 488 слов.      
+8683 токенов, порог  5 - 487 слов (1 изолянт).       
 Сохраняем terms.     
-
+![Impact_investment_semantic_5threshold](https://github.com/user-attachments/assets/a0dea742-adda-41b3-8e0a-c6b3b2d6c9d4)
 файлы с окончанием 7.    
  
 
