@@ -27,10 +27,10 @@
 `Full text ("philanthropy" OR "philanthropic") AND ("social investment" OR "impact investment")`
 ![image](https://github.com/user-attachments/assets/84e5c3fa-f12a-4fc8-b28e-59550c605325)
 Итого 4572 публикации 
-[Ссылка на OpenAlex](https://openalex.org/works?page=1&filter=default.search%3A%28%22philanthropy%22%20OR%20%22philanthropic%22%29%20AND%20%28%22social%20investment%22%20OR%20%22impact%20investment%22%29&group_by=publication_year,open_access.is_oa,primary_topic.id,authorships.institutions.lineage,type,authorships.author.id,authorships.countries,keywords.id,grants.funder)
-[Ссылка на API ](https://api.openalex.org/works?page=1&filter=default.search:(%22philanthropy%22+OR+%22philanthropic%22)+AND+(%22social+investment%22+OR+%22impact+investment%22)&sort=relevance_score:desc&per_page=10&apc_sum=false&cited_by_count_sum=false)
+[Ссылка на OpenAlex](https://openalex.org/works?page=1&filter=default.search%3A%28%22philanthropy%22%20OR%20%22philanthropic%22%29%20AND%20%28%22social%20investment%22%20OR%20%22impact%20investment%22%29&group_by=publication_year,open_access.is_oa,primary_topic.id,authorships.institutions.lineage,type,authorships.author.id,authorships.countries,keywords.id,grants.funder)    
+[Ссылка на API ](https://api.openalex.org/works?page=1&filter=default.search:(%22philanthropy%22+OR+%22philanthropic%22)+AND+(%22social+investment%22+OR+%22impact+investment%22)&sort=relevance_score:desc&per_page=10&apc_sum=false&cited_by_count_sum=false)    
 
 ## Уровень 3 
 `Full text `
-`"sustainability" AND ("philanthropy" OR "philanthropic") AND ("social investment" OR "impact investment")`
-3700+ публикаций 
+`"sustainability" AND ("philanthropy" OR "philanthropic") AND ("social investment" OR "impact investment")`    
+3700+ публикаций      
