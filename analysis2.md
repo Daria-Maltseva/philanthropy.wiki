@@ -1,4 +1,6 @@
-# Private wealth 
+# Analysis 2 - Private wealth 
+Папка Data 2 и Analysis 2
+
 ## Сеть ключевых слов     
 Всего 730 ключевых слов которые встречаются минимум 1 раз.       
 LCC = 514 слов      
@@ -11,7 +13,7 @@ LCC = 514 слов
 ![Private_wealth_semantic_2threshold](https://github.com/user-attachments/assets/caab30b1-3e90-4f65-88e6-56182593de45)
 файлы с окончанием 5.    
  
-# Social impact 
+# Analysis 2 - Social impact 
 ## Сеть ключевых слов    
 1762 ключевых слова, 351 слово встречается минимум 4 раза.    
 делаем список ключевых слов    
